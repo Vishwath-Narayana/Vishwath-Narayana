@@ -1,188 +1,177 @@
 
-<!--
-  Vishwath Narayana | GitHub Profile README
-  Repository: Vishwath-Narayana/Vishwath-Narayana
--->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=200&section=header&text=VISHWATH%20NARAYANA&fontSize=42&fontColor=FFFFFF&fontAlignY=40&desc=SOFTWARE%20ENGINEER%20%7C%20AI%20%7C%20PRODUCT%20BUILDER&descSize=13&descAlignY=62&animation=fadeIn" width="100%" alt="Vishwath Narayana"/>
+# VISHWATH NARAYANA
+
+`SOFTWARE ENGINEERING` &nbsp; / &nbsp; `AI SYSTEMS` &nbsp; / &nbsp; `PRODUCTS`
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Building+software+that+solves+real+problems;Exploring+AI%2C+data+systems+%26+SaaS;Turning+ideas+into+working+products;Engineering+the+future+one+commit+at+a+time" alt="Animated introduction"/>
+**I build systems, explore ideas, and turn software into something useful.**
 
-<br/><br/>
+<br/>
 
-<a href="https://github.com/Vishwath-Narayana">
-  <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/>
-</a>
-<a href="https://www.linkedin.com/">
-  <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/>
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=Vishwath-Narayana&style=flat-square&color=7C3AED&label=PROFILE+VIEWS" alt="Profile views"/>
+<a href="https://vishwath-portfolio.vercel.app">PORTFOLIO ↗</a>
+&nbsp;&nbsp; / &nbsp;&nbsp;
+<a href="https://github.com/Vishwath-Narayana">GITHUB ↗</a>
+&nbsp;&nbsp; / &nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/vishwath-t-3563702a0">LINKEDIN ↗</a>
 
 </div>
 
 ---
-
-## 01 / About Me
-
-I'm Vishwath Narayana — a Computer Science & Engineering student, software developer, and product builder passionate about creating useful, scalable, and intelligent software.
-
-I enjoy working across the software development lifecycle, from exploring an idea and designing its architecture to building, testing, and deploying applications.
-
-My interests include:
-
-- Software engineering and backend development
-- Artificial Intelligence and Generative AI
-- Data engineering and data platforms
-- SaaS products and startup development
-- Cloud infrastructure and system design
-- Building products that solve real-world problems
-
-I believe great software is built at the intersection of engineering, thoughtful design, and practical problem-solving.
-
----
-
-## 02 / Featured Projects
 
 <div align="center">
 
-<a href="https://github.com/Vishwath-Narayana/FileDrive">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Vishwath-Narayana&repo=FileDrive&theme=transparent&hide_border=true&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9" alt="FileDrive"/>
-</a>
-
-<a href="https://github.com/Vishwath-Narayana/Portfolio">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Vishwath-Narayana&repo=Portfolio&theme=transparent&hide_border=true&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9" alt="Portfolio"/>
-</a>
-
-<a href="https://github.com/Vishwath-Narayana/saas-payment-dashboard">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Vishwath-Narayana&repo=saas-payment-dashboard&theme=transparent&hide_border=true&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9" alt="SaaS Payment Dashboard"/>
-</a>
+<sub>ENGINEERING FIELD NOTES &nbsp; · &nbsp; VOL. 01 &nbsp; · &nbsp; 2026</sub>
 
 </div>
 
-### What I'm Building
+## The premise
 
-| Area | Focus |
-|:---|:---|
-| AI Engineering | LLM applications, RAG systems and AI-assisted development |
-| SaaS Development | Scalable applications, APIs and product architecture |
-| Data Engineering | Data processing, pipelines and infrastructure |
-| Product Engineering | Turning ideas into reliable software products |
+I’m a Computer Science & Engineering student interested in the space between engineering and product creation.
+
+I like understanding how things work beneath the surface — how data moves, how systems are designed, how applications scale, and how intelligent software can solve problems that matter.
+
+My work moves across software engineering, data systems, AI, and SaaS.
+
+Not just building to learn a technology.
+
+Building to understand what it can make possible.
 
 ---
 
-## 03 / Technology Stack
+## Selected work
 
-### Programming Languages
+<sub>THREE PROJECTS FROM THE WORKBENCH</sub>
 
-<div align="left">
-<img src="https://skillicons.dev/icons?i=python,java,js,ts,sql&theme=dark" alt="Programming languages"/>
-</div>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### AI & Data
+### 01 — FileDrive
 
-<div align="left">
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,postgres,mysql&theme=dark" alt="AI and data technologies"/>
-</div>
+**File management / software**
 
-### Cloud & Infrastructure
+A project exploring file-oriented software and application development.
 
-<div align="left">
-<img src="https://skillicons.dev/icons?i=aws,docker,linux,redis&theme=dark" alt="Cloud and infrastructure"/>
-</div>
+<a href="https://github.com/Vishwath-Narayana/FileDrive">EXPLORE REPOSITORY ↗</a>
 
-### Development Tools
+</td>
+<td width="50%" valign="top">
 
-<div align="left">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,bash&theme=dark" alt="Development tools"/>
+### 02 — SaaS Payment Dashboard
+
+**Product / application**
+
+A dashboard project focused on SaaS payment workflows and interface development.
+
+<a href="https://github.com/Vishwath-Narayana/saas-payment-dashboard">EXPLORE REPOSITORY ↗</a>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 03 — Indian F&O AI
+
+**Quantitative research / AI**
+
+A research and backtesting platform for Indian Futures & Options markets, with a focus on risk management and systematic strategy development.
+
+<a href="https://github.com/Vishwath-Narayana/indian-fno-ai">EXPLORE REPOSITORY ↗</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+## The technical landscape
+
+<sub>TOOLS I WORK WITH AND CONTINUE TO EXPLORE</sub>
+
+| DOMAIN | TECHNOLOGIES |
+|:--|:--|
+| Languages | Python · Java · JavaScript · TypeScript · SQL |
+| Data & AI | Python · PyTorch · TensorFlow · PostgreSQL · MySQL |
+| Infrastructure | AWS · Docker · Linux · Redis |
+| Development | Git · GitHub · VS Code · Bash |
+
+<br/>
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,java,js,ts,postgres,aws,docker,linux,git,github&theme=dark" alt="Technology stack"/>
+
 </div>
 
 ---
 
-## 04 / Current Focus
+## Current investigations
+
+<sub>QUESTIONS I'M EXPLORING THROUGH SOFTWARE</sub>
+
+**01 / Intelligent applications**
+
+How can LLMs, retrieval systems, and AI-assisted development create applications that are genuinely useful?
+
+**02 / Systems engineering**
+
+How do we design software that remains reliable as complexity, data, and usage increase?
+
+**03 / Financial technology**
+
+How can research, data, and systematic testing improve the way financial strategies are evaluated?
+
+**04 / Product development**
+
+How do we transform an idea into a product that people actually want to use?
+
+---
+
+## Engineering principles
+
+<sub>A FEW THINGS I KEEP COMING BACK TO</sub>
 
 ```text
-╭────────────────────────────────────────────────────────────╮
-│  01  ARTIFICIAL INTELLIGENCE                              │
-│      Generative AI, LLMs, RAG and intelligent applications│
-│                                                            │
-│  02  SOFTWARE ENGINEERING                                  │
-│      Backend systems, APIs and scalable architecture      │
-│                                                            │
-│  03  DATA ENGINEERING                                      │
-│      Reliable pipelines and data infrastructure           │
-│                                                            │
-│  04  PRODUCT DEVELOPMENT                                   │
-│      SaaS platforms and real-world software solutions      │
-╰────────────────────────────────────────────────────────────╯
+01   Understand the problem before choosing the stack.
+
+02   Prefer systems that are simple to reason about.
+
+03   Make decisions based on evidence, not assumptions.
+
+04   Build for actual use, not just a successful demo.
+
+05   Keep learning by building things that are difficult.
 ```
 
 ---
 
-## 05 / GitHub Analytics
+## The activity record
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Vishwath-Narayana&show_icons=true&include_all_commits=true&rank_icon=github&theme=transparent&hide_border=true&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9" height="180" alt="GitHub statistics"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vishwath-Narayana&layout=compact&langs_count=8&theme=transparent&hide_border=true&title_color=A78BFA&text_color=C9D1D9" height="180" alt="Most used programming languages"/>
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=Vishwath-Narayana&theme=transparent&hide_border=true&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" width="80%" alt="GitHub contribution streak"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Vishwath-Narayana&bg_color=ffffff&color=24292f&line=6e40c9&point=6e40c9&area=true&hide_border=true&theme=github-compact" width="100%" alt="Contribution activity"/>
 
 </div>
 
 ---
 
-## 06 / Contribution Activity
-
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Vishwath-Narayana&bg_color=0D1117&color=C9D1D9&line=A78BFA&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub contribution activity"/>
-
-</div>
-
----
-
-## 07 / Beyond the Code
-
-Outside of writing code, I'm interested in:
-
-- Building and growing technology products
-- Exploring emerging AI technologies
-- Understanding startup ecosystems
-- Learning about system architecture and engineering
-- Collaborating with people who enjoy building ambitious things
-
----
-
-## 08 / Let's Connect
-
-I'm always interested in connecting with developers, engineers, founders, and people building interesting technology.
-
-<div align="center">
-
-<a href="https://github.com/Vishwath-Narayana">
-  <img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/>
-</a>
+<sub>END OF CURRENT ENTRY</sub>
 
 <br/><br/>
 
-<a href="https://www.linkedin.com/">
-  <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/>
-</a>
+### More ideas. Better systems. Useful software.
+
+<br/>
+
+<a href="https://vishwath-portfolio.vercel.app">VIEW PORTFOLIO ↗</a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=100&section=footer&text=BUILD%20%E2%80%A2%20LEARN%20%E2%80%A2%20SHIP&fontSize=20&fontColor=A78BFA&animation=fadeIn" width="100%" alt="Build learn ship"/>
-
-<sub>Designed with purpose. Built with curiosity. Shipped with passion.</sub>
+<sub>VISHWATH NARAYANA &nbsp; / &nbsp; SOFTWARE & SYSTEMS</sub>
 
 </div>
